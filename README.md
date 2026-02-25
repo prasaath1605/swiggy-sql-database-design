@@ -6,8 +6,6 @@
 
 ---
 
-## 📌 Overview
-
 ## 📌 Project Overview
 
 This project presents a **production-inspired relational database design** for a Swiggy-like food delivery platform using PostgreSQL.
@@ -120,3 +118,4 @@ Aspiring Data Engineer / Data Science Enthusiast
 > Execute `schema.sql` → `sample_data.sql` → `sample_queries.sql` in PostgreSQL.
 
 ---
+
